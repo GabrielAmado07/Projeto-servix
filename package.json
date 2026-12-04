@@ -6,7 +6,7 @@
 
   "scripts": {
     "build": "node generate-env.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --check JavaScript/main.js && node --check generate-env.js && node --check api/cep.js"
   },
   "repository": {
     "type": "git",

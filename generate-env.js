@@ -46,5 +46,5 @@ const content = `window.ENV = {
 };`;
 
 // Salva o arquivo na raiz (ou na pasta pública, dependendo da sua estrutura)
-fs.writeFileSync('./env-config.js', content);
+fs.writeFileSync(path.join(__dirname, 'env-config.js'), content);
 console.log('Arquivo env-config.js gerado com sucesso!');
